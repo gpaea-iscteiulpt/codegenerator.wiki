@@ -78,5 +78,5 @@ This constructor will define the code that will be originated from the macro and
   * _INSIDEMETHOD_ (Only works inside a method);
   * _OUTSIDEMETHOD_ (Only works outside a method);
 
-After the contributor implementation, the new snippets will be added to the system the system is started.
-To have access to the respective macros, the user only needs to select the text and click on the **"Generate code"** button, and if the macro exists on the system, it will be replaced by the respective code.
+After the contributor implementation, the new snippets will be added at the start of the system.
+To have access to the respective macros, the user only needs to select the text and click on the **"Generate code"** button, and if the macro exists on the system and passes throw the range scope condition, it will be replaced by the respective code.
