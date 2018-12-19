@@ -46,6 +46,9 @@ The code will be added after the last function/method found in the path class, i
 * **_addClass(String path, AccessibilityType acessability, String className)_** - Creates a new java class with a certain accessibility and name on the determined path.
 
 
+NOTE: AccessibilityType is a ENUM that has the following options: _PRIVATE_, _PROTECTED_ and _PUBLIC_. The contributor should use this ENUM to define the type of accessibility the respective code statement will have.
+ 
+
 ## Extension-points:
 
 There is one available extension-points: _**snippets**_. This brings the opportunity to contributors create their own snippets by using the following extension: 
