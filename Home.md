@@ -6,16 +6,16 @@ This component brings code generator functionalities to the ISCDE system. Some o
 
 This component brings some base functionalities to generate code. Those functionalities can be used with the respective buttons on the provided view (**_Code View_**), namely the following ones:
 
-* **Generate code** - Selected test like _sysout_ when the **_Generate code_** button is pressed, it will generate the corresponding code, in this case it will replace _sysout_ for _system.out.println("");_. Other cases are the _class name_ will generate a public constructor of the class with no parameters, _main_ will generate a main method like _public static void main(String[] args){}_.
+* **Generate code** - Selected text like _sysout_ when the **_Generate code_** button is pressed, it will generate the corresponding code, in this case it will replace _sysout_ for _system.out.println("");_. Other cases are the _class name_ will generate a public constructor of the class with no parameters, _main_ will generate a main method like _public static void main(String[] args){}_. All the earlier cases are evaluated depending where the cursor of the code is located, meaning that _sysout_ macro only works inside a method or _main_ macro only works outside a method and inside the class brackets.
 Extensions made on the extension-point _snippet_ will be checked in this functionality that will be later explained;
 
-* **Generate Getters and Setters** - Generate the setters and getters for the attributes in the class at the cursor position;
+* **Generate Getters and Setters** - Generate the setters and getters for the attributes in the class at the cursor position. If some of the getters and setters already exists in the class, they will not be replicated;
 
 * **Comment/Uncomment block of code** - Comment or uncomment the selected block of code;
 
 * **Generate toString()** - Creates the toString() method with the information of the class, with the name of the class and the respective fields and fields values;
 
-* **Generate constructor with fields...** - Generates the constructor of the respective class with the attributes in the class;
+* **Generate constructor with fields...** - Generates the constructor of the respective class with the attributes in the class. If the selected constructor already exists in the class, it will not be replicated;
 
 * **Surround with try/catch** - Surrounds the selected text with a try/catch statement;
 
